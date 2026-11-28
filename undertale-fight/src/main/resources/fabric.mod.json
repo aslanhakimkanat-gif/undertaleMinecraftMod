@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "undertalefight",
+  "version": "${version}",
+  "name": "Undertale-style FIGHT",
+  "description": "Каждый удар открывает полоску FIGHT: чем ближе к центру, тем сильнее удар.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.undertalefight.FightMod"],
+    "client": ["com.example.undertalefight.FightClient"]
+  },
+  "mixins": ["undertalefight.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
